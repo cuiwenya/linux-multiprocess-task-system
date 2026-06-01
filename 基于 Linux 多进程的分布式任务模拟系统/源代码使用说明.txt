@@ -1,0 +1,27 @@
+一、文件结构说明
+distributed_system_project/
+├── src/                      # 源代码目录
+│   ├── config.py             # 配置文件（城市、旅行家、端口等）
+│   ├── utils.py              # 工具函数（日志、进度条、颜色输出等）
+│   ├── city_server.py        # 城市服务器模块
+│   ├── base_station.py       # 基地服务器模块
+│   ├── traveler.py           # 旅行家模块
+│   ├── main.py               # 主控制程序
+│   └── __init__.py
+├── logs/                     # 运行日志目录（自动创建）
+├── reports/                  # 报告输出目录（自动创建）
+└── README.md                 # 说明文档
+二、安装与配置
+1. 获取源代码
+将项目源码（上述所有文件）放置在任意目录下，例如 /home/username/distributed_system_project/
+2. 确认Python版本
+python3 --version 
+3. 设置执行权限
+chmod +x src/*.py
+4. 配置参数
+城市配置：编辑 src/config.py 中的 CITIES 列表，可添加/修改城市。
+旅行家配置：编辑 src/config.py 中的 TRAVELERS 列表。
+端口配置：修改 NETWORK_CONFIG 中的端口号。
+三、运行
+cd distributed_system_project/src
+python3 main.py
